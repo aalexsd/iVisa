@@ -9,40 +9,40 @@ environment:
 
 dependencies:
   auto_size_text: 3.0.0
-  dio: 5.7.0
-  drift: 2.21.0
-  drift_dev: 2.21.2
-  feedback: 3.1.0
-  feedback_sentry: 3.1.0
-  flex_color_scheme: 7.3.1
+  dio: ^5.9.0
+  drift: ^2.28.1
+  drift_dev: ^2.28.0
+  feedback: ^3.2.0
+  feedback_sentry: ^3.2.0
+  flex_color_scheme: ^8.1.1
   flutter:
     sdk: flutter
-  flutter_flavorizr: 2.2.3
+  flutter_flavorizr: ^2.3.1
   flutter_riverpod: 2.6.1
-  package_info_plus: 8.1.0
+  package_info_plus: ^8.3.1
   path: 1.9.0
   path_provider: 2.1.5
   riverpod_annotation: 2.6.1
-  sentry_flutter: 8.14.2
-  shared_preferences: 2.3.2
-  sqlite3: 2.4.7
-  sqlite3_flutter_libs: 0.5.26
-  mixpanel_flutter: 2.4.1
-  firebase_core: 3.13.0
-  firebase_analytics: 11.4.5
+  sentry_flutter: ^9.6.0
+  shared_preferences: ^2.5.3
+  sqlite3: ^2.9.0
+  sqlite3_flutter_libs: ^0.5.39
+  mixpanel_flutter: ^2.4.4
+  firebase_core: ^4.0.0
+  firebase_analytics: ^12.0.0
   upgrader: ^11.5.0
   url_launcher: ^6.3.2
   force_update_helper: ^0.2.1
 
 dev_dependencies:
   sentry_dart_plugin: ^3.1.1
-  build_runner: 2.4.13
-  custom_lint: 0.7.0
-  flutter_launcher_icons: 0.14.1
+  build_runner: ^2.4.15
+  custom_lint: ^0.7.6
+  flutter_launcher_icons: ^0.14.4
   flutter_lints: 5.0.0
-  flutter_native_splash: 2.4.1
-  riverpod_generator: 2.6.2
-  riverpod_lint: 2.6.2
+  flutter_native_splash: ^2.4.4
+  riverpod_generator: ^2.6.5
+  riverpod_lint: ^2.6.5
 
 flutter:
   uses-material-design: true
