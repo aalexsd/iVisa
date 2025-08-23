@@ -3,5 +3,5 @@
 
 FLUTTER_TARGET=lib/main_stg.dart
 ASSET_PREFIX=stg
-BUNDLE_NAME=Flutter Ship Stg
-BUNDLE_DISPLAY_NAME=Flutter Ship Stg
+BUNDLE_NAME=iVisa Stg
+BUNDLE_DISPLAY_NAME=iVisa Stg

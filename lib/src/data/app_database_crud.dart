@@ -242,6 +242,22 @@ extension AppDatabaseCRUD on AppDatabase {
     });
   }
 
+  /// Get the completed tasks count
+  Future<int> fetchCompletedTasksCount() {
+    final query = select(taskStatuses).join([
+      innerJoin(
+        tasks,
+        tasks.id.equalsExp(taskStatuses.taskId),
+      )
+    ]);
+
+    query.where(taskStatuses.completed.equals(true));
+
+    return query.get().then((rows) {
+      return rows.where((row) => row.readTable(taskStatuses).completed).length;
+    });
+  }
+
   /// Update the completion status of a given task
   Future<void> updateTaskCompletionStatus({
     required int appId,

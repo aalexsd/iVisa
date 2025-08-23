@@ -3,5 +3,5 @@
 
 FLUTTER_TARGET=lib/main_dev.dart
 ASSET_PREFIX=dev
-BUNDLE_NAME=Flutter Ship Dev
-BUNDLE_DISPLAY_NAME=Flutter Ship Dev
+BUNDLE_NAME=iVisa Dev
+BUNDLE_DISPLAY_NAME=iVisa Dev
